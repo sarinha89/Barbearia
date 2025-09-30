@@ -1,0 +1,54 @@
+main{
+    width: 940px;
+    margin:  0 auto;
+}
+
+form{
+    padding: 40px 0;
+}
+
+form label, form p{
+    display:block ;
+    font-size: 20px;
+    margin: 0 0 8px 0;
+}
+.class-input{
+    display:block ;
+    margin: 0 0 20px 0;
+    padding: 10px 25px;
+    width: 50%;
+}
+.checkbox{
+    padding: 20px 0 ;
+}
+
+.enviar{
+    width: 40%;
+    padding: 15px 0;
+    background-color:rgb(79, 70, 70) ;
+    color: white;
+    font-weight: bold;
+    font-size: 19px;
+    border-radius: 5px;
+    transition: 0.4s all;
+}
+
+.enviar:hover{
+    background-color: rgb(130, 120, 120);
+    transform: scale(1.01);
+}
+
+table{
+    margin: 20px 0 40px 0;
+}
+ 
+thead{
+    background-color: rgb(70, 66, 66);
+    color: aliceblue;
+    font-weight: bold;
+}
+
+td, th{
+    border: 1px solid black;
+    padding: 10px 8px;
+}
